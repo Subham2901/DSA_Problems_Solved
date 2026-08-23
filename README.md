@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0128-longest-consecutive-sequence) |
+| [0138-copy-list-with-random-pointer](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0205-isomorphic-strings) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0021-merge-two-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0061-rotate-list) |
+| [0138-copy-list-with-random-pointer](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0237-delete-node-in-a-linked-list) |
