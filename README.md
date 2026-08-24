@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0054-spiral-matrix) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0119-pascals-triangle-ii) |
@@ -215,4 +218,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0142-linked-list-cycle-ii) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Subham2901/DSA_Problems_Solved/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
